@@ -1,0 +1,15 @@
+{
+  "name": "steinel-smart-space-sensor",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "ampx:sandbox": "npx ampx sandbox",
+    "ampx:generate": "npx ampx generate outputs"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.22.0",
+    "@aws-amplify/backend-cli": "^1.8.2",
+    "typescript": "^5.9.3"
+  }
+}
